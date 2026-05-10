@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+
+# API keys — NEVER push
+.env
+
+# ChromaDB — too large
+data/vectorstore/
+data/vectorbase/
+
+# Scraped raw data — regeneratable
+data/raw/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter leftovers
+*.ipynb
